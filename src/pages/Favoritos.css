@@ -1,0 +1,214 @@
+.favoritos-page {
+  flex: 1;
+  background: linear-gradient(135deg, #f5f7ff 0%, #ffffff 100%);
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.favoritos-container {
+  max-width: 1400px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.favoritos-header {
+  background: white;
+  padding: 60px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.favoritos-subtitle {
+  font-size: 16px;
+  color: var(--color-primary);
+  font-weight: 600;
+  margin: 0 0 15px 0;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.favoritos-main-title {
+  font-size: 52px;
+  color: var(--color-text-dark);
+  font-weight: 700;
+  margin: 0 0 30px 0;
+  line-height: 1.2;
+}
+
+.favoritos-intro {
+  font-size: 16px;
+  color: var(--color-text-light);
+  line-height: 1.8;
+  margin: 0;
+  max-width: 800px;
+}
+
+.favoritos-why {
+  background: var(--color-primary-light);
+  padding: 40px;
+  border-radius: 12px;
+}
+
+.favoritos-why-title {
+  font-size: 18px;
+  color: var(--color-primary);
+  font-weight: 600;
+  margin: 0 0 15px 0;
+}
+
+.favoritos-why-text {
+  font-size: 15px;
+  color: var(--color-text-light);
+  line-height: 1.8;
+  margin: 0;
+}
+
+.favoritos-learning-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.favoritos-learning-title {
+  font-size: 36px;
+  color: var(--color-primary);
+  font-weight: 700;
+  margin: 0;
+  text-align: center;
+}
+
+.favoritos-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.favorito-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px 30px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.favorito-card:hover {
+  box-shadow: 0 12px 40px rgba(0, 52, 204, 0.2);
+  transform: translateY(-8px);
+}
+
+.favorito-icon-container {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, #f0f4ff 0%, #e6f0ff 100%);
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.favorito-icon-container svg {
+  width: 90%;
+  height: 90%;
+}
+
+.favorito-titulo {
+  font-size: 20px;
+  color: var(--color-primary);
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.favorito-descripcion {
+  font-size: 14px;
+  color: var(--color-text-light);
+  line-height: 1.7;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .favoritos-container {
+    gap: 40px;
+  }
+
+  .favoritos-header {
+    padding: 40px;
+  }
+
+  .favoritos-main-title {
+    font-size: 40px;
+  }
+
+  .favoritos-learning-title {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .favoritos-page {
+    padding: 20px;
+  }
+
+  .favoritos-container {
+    gap: 30px;
+  }
+
+  .favoritos-header {
+    padding: 30px;
+  }
+
+  .favoritos-subtitle {
+    font-size: 14px;
+  }
+
+  .favoritos-main-title {
+    font-size: 28px;
+  }
+
+  .favoritos-intro {
+    font-size: 14px;
+  }
+
+  .favoritos-why {
+    padding: 25px;
+  }
+
+  .favoritos-why-title {
+    font-size: 16px;
+  }
+
+  .favoritos-why-text {
+    font-size: 13px;
+  }
+
+  .favoritos-learning-title {
+    font-size: 22px;
+  }
+
+  .favoritos-cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .favorito-card {
+    padding: 30px 20px;
+  }
+
+  .favorito-titulo {
+    font-size: 18px;
+  }
+
+  .favorito-descripcion {
+    font-size: 13px;
+  }
+}
