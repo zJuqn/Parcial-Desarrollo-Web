@@ -8,7 +8,7 @@ function Presentacion() {
         <div className="presentacion-content">
           <h1 className="presentacion-greeting">Hola</h1>
           <div className="presentacion-info">
-            <h2 className="presentacion-name">Soy Juan Jose Coronel Perez (192643)</h2>
+            <h2 className="presentacion-name">Soy Juan Jose Coronel Perez (192643) y Luis Miguel Verjel Rojas (192570)</h2>
             <p className="presentacion-role">Estudiante de Ing. Sistemas</p>
           </div>
         </div>
